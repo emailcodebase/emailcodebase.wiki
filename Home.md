@@ -47,4 +47,4 @@ As often as possible. That said, full time developers often lack time to support
 Please email emlcodebase@gmail.com.
 
 ## Why is the email emlcodebase@gmail.com instead of the full emailcodebase@gmail.com?
-Some other developer jerk took emailcodebase but didn't get the github username. ¯\_(ツ)_/¯
+Some other developer jerk took emailcodebase but didn't claim the github username. ¯\_(ツ)_/¯
