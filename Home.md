@@ -30,7 +30,9 @@ The email codebase functions well in the following environments:
 * Yahoo (IE/FF/GC)
 
 ## What do you mean "functions well"?
-It is impossible to create an email codebase which produces the exact same user experience in all environments; Lotus Notes 7 will never support responsive techniques. The goal then is to provide a consistently positive user experience in all email clients. Email environments are notoriously quirky and often solving for one rendering challenge will create more challenges in other rendering environments. Focusing on the major email clients by market share (http://www.emailclientmarketshare.com), the email codebase solves for 99% of use cases.
+It is impossible to create an email codebase which produces the exact same user experience in all environments; Lotus Notes 7 will never support responsive techniques. The goal then is to provide a consistently positive user experience in all email clients. 
+
+Email environments are notoriously quirky. Often solving for one rendering challenge creates challenges in other rendering environments. Focusing on the major email clients by market share (http://www.emailclientmarketshare.com), the email codebase solves for 99% of use cases.
 
 ## What is this CSS naming convention?
 Block Element Modifier (BEM) is a methodology that helps you to create reusable components and code sharing in front-end development (http://www.getbem.com).
