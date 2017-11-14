@@ -59,4 +59,4 @@ Hybrid is not dependent on media query support to respond to different device/wi
 Please email emlcodebase@gmail.com.
 
 ## Why is the email emlcodebase@gmail.com instead of the full emailcodebase@gmail.com?
-Some other developer jerk took emailcodebase but didn't claim the github username. ¯\\_(ツ)_/¯
+Some other developer jerk took emailcodebase but didn't claim the github username. ¯\\__(ツ)__/¯
