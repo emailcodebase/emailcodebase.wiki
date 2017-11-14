@@ -44,7 +44,11 @@ One word: portability. Any email developer worth her/his salt has picked up anot
 As often as possible. That said, full time developers lack time to support open source projects. The commitment, therefore, is at least quarterly. As new, major developments arise from Google, Microsoft, et al., more timely updates will follow.
 
 ## What's the difference between the files?
-_00_Responsive_Shell_ is the stripped-out version of _01_Responsive_Example_. `02_Hybrid_Shell` is the stripped-out version of `03_Hybrid_Example`. If new to the email codebase, start with the Examples to understand the code architecture. When ready to develop, grab one of the Shells and have at it.
+`00_Responsive_Shell` is the stripped-out version of `01_Responsive_Example`. 
+
+`02_Hybrid_Shell` is the stripped-out version of `03_Hybrid_Example`. 
+
+If new to the email codebase, start with the Examples to understand the code architecture. When ready to develop, grab one of the Shells and have at it.
 
 ## What's the difference between Responsive and Hybrid?
 Responsive is dependent on media query support to "respond" to different device/window sizes. Rendering environments which support media queries constitute roughly 90% of the market. Distinctly, Responsive supports content swapping (show/hide functionality) between desktop and mobile environments.
